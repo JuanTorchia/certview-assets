@@ -1,0 +1,26 @@
+name: Asset request
+description: Request a real capture for a documented CertView workflow.
+title: "[Request]: "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: textarea
+    id: use
+    attributes:
+      label: Intended use
+      description: Which listing, document, or product page needs this capture?
+    validations:
+      required: true
+  - type: textarea
+    id: state
+    attributes:
+      label: Product state to capture
+      description: Name the real CertView workflow and synthetic fixture.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Required viewport, theme, dimensions, and alt text.
+    validations:
+      required: true
