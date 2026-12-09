@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: CertView questions
+    url: https://github.com/JuanTorchia/certificate-viewer-open-vscode/discussions/categories/q-a
+    about: Ask product usage questions in the main CertView repository.
+  - name: Private security report
+    url: https://github.com/JuanTorchia/certview-assets/security/advisories/new
+    about: Report a screenshot that may disclose sensitive data.

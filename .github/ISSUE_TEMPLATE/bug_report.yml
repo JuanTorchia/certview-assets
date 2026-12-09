@@ -1,0 +1,30 @@
+name: Incorrect or unsafe asset
+description: Report an inaccurate, broken, or potentially sensitive capture.
+title: "[Asset]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Problem
+      options:
+        - Incorrect product state
+        - Sensitive or personal data
+        - Broken image
+        - Misleading alt text or documentation
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: Asset filename
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Do not repeat secrets or sensitive values here; use the private security form for disclosures.
+    validations:
+      required: true
